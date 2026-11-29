@@ -35,6 +35,7 @@ def search_glossary(query: str) -> str:
 
     AIエンジニアリングの用語や、この講座（AIE2026）に固有の言葉について
     答える前に使うこと。query には調べたい用語を1つだけ入れる（例: "LoRA"）。
+    「3レベル」や宿題の構成について質問された場合は、このツールを優先して使うこと。
     """
     q = _normalize(query)
     if not q:
